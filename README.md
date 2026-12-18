@@ -1,16 +1,30 @@
-# React + Vite
+# Firebase Contact App
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A contact management web app built with React and Firebase. Users can add contacts with a name and email, and the data is saved to Firebase and shown on screen.
 
-Currently, two official plugins are available:
+## Features
+- Add a new contact (name and email)
+- View all saved contacts
+- Update a contact
+- Delete a contact
+- Search contacts
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Technologies Used
+- React.js (Vite)
+- Tailwind CSS
+- React Context API
+- React Hooks
+- Firebase
 
-## React Compiler
+## Screenshot
+(Upload your app screenshot here)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## How to Run
+1. Clone the repo: `git clone https://github.com/hilalkhan121/react-contacts-app.git`
+2. Go to the folder: `cd react-contacts-app`
+3. Install packages: `npm install`
+4. Add your own Firebase config in the project
+5. Start the app: `npm run dev`
 
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Author
+Muhammad Hilal - [GitHub](https://github.com/hilalkhan121)
